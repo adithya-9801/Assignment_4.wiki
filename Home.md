@@ -80,6 +80,22 @@ _l. The value in the Length field is the length of what? Verify your claim with 
 
 
 
+_m. What is the protocol number for UDP? Give your answer in both hexadecimal and decimal notation._
+
+![image](https://github.com/adithya-9801/Assignment_4/assets/103358857/0028dc81-266a-468c-b94e-b1c790fa4369)
+
+
+_n. Examine a pair of UDP packets in which your host sends the first UDP packet and the second UDP packet is a reply to this first UDP packet. (Hint: for a second packet to be sent in response to a first packet, the sender of the first packet should be the destination of the second packet). Describe the relationship between the port numbers in the two packets._
+
+![image](https://github.com/adithya-9801/Assignment_4/assets/103358857/d277973c-5715-4358-a8de-1ccc40e9a8da)
+
+![image](https://github.com/adithya-9801/Assignment_4/assets/103358857/e176cc4f-4536-4f9c-be80-8a1594bb713f)
+
+
+
+
+
+
 
 
 
