@@ -1,0 +1,21 @@
+## 1. Open the pcap file “tcp” in Wireshark to answer the following questions.
+
+_a. What is the IP address and TCP port number used by the client computer (source) that is transferring the file to gaia.cs.umass.edu?_
+
+![image](https://github.com/adithya-9801/Assignment_4/assets/103358857/038a41e7-47a6-488d-b45a-c78f753ed671)
+
+
+_b. What is the IP address of gaia.cs.umass.edu? On what port number is it sending and receiving TCP segments for this connection?_
+
+![image](https://github.com/adithya-9801/Assignment_4/assets/103358857/edc64226-8773-4689-bfd6-ebe0cd62957a)
+
+_c.What is the sequence number of the TCP SYN segment that is used to initiate the TCP connection between the client computer and gaia.cs.umass.edu? What is it in the segment that identifies the segment as a SYN segment?_
+
+![image](https://github.com/adithya-9801/Assignment_4/assets/103358857/87932867-8237-48c7-ab1c-461ddd2db979)
+
+![image](https://github.com/adithya-9801/Assignment_4/assets/103358857/e3bdc46a-57a5-4996-850f-13a6bbebcd4e)
+
+_d. What is the sequence number of the SYNACK segment sent by gaia.cs.umass.edu to the client computer in reply to the SYN? What is the value of the Acknowledgement field in the SYNACK segment? How did gaia.cs.umass.edu determine that value? What is it in the segment that identifies the segment as a SYNACK segment?_
+
+
+
