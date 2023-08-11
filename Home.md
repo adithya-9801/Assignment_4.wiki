@@ -13,9 +13,36 @@ _c.What is the sequence number of the TCP SYN segment that is used to initiate t
 
 ![image](https://github.com/adithya-9801/Assignment_4/assets/103358857/87932867-8237-48c7-ab1c-461ddd2db979)
 
-![image](https://github.com/adithya-9801/Assignment_4/assets/103358857/e3bdc46a-57a5-4996-850f-13a6bbebcd4e)
+![image](https://github.com/adithya-9801/Assignment_4/assets/103358857/facbc718-ee9f-4bb5-8226-4a332e2915b4)
 
 _d. What is the sequence number of the SYNACK segment sent by gaia.cs.umass.edu to the client computer in reply to the SYN? What is the value of the Acknowledgement field in the SYNACK segment? How did gaia.cs.umass.edu determine that value? What is it in the segment that identifies the segment as a SYNACK segment?_
+
+![image](https://github.com/adithya-9801/Assignment_4/assets/103358857/a9c2a58b-2c4b-4ba0-8e79-bc454a9fcc68)
+
+![image](https://github.com/adithya-9801/Assignment_4/assets/103358857/2524a73b-7b63-44fa-8db5-a8c4ce87ee13)
+
+
+_e. What is the sequence number of the TCP segment containing the HTTP POST command? Note that in order to find the POST command, you’ll need to dig into the packet content field at the bottom of the Wireshark window, looking for a segment with a “POST” within its DATA field._
+
+![image](https://github.com/adithya-9801/Assignment_4/assets/103358857/c78d503f-e098-4e88-9c21-af1d753a98b3)
+
+
+f. Plot the RTT graph using Wireshark.
+
+![image](https://github.com/adithya-9801/Assignment_4/assets/103358857/cd46fb19-6437-4eb1-9fc1-511642af7e4b)
+
+g. What is the length of each of the first six TCP segments (HTTP POST)?
+
+![image](https://github.com/adithya-9801/Assignment_4/assets/103358857/dd1443e7-57f0-439f-af49-e11b4b0420f4)
+
+![image](https://github.com/adithya-9801/Assignment_4/assets/103358857/f12dd708-1d26-4de0-8e24-ed0c2cc45cae)
+
+
+h. Are there any retransmitted segments in the trace file? What did you check for (in the trace) in order to answer this question?
+
+
+
+
 
 
 
