@@ -24,21 +24,51 @@ _d. What is the sequence number of the SYNACK segment sent by gaia.cs.umass.edu 
 
 _e. What is the sequence number of the TCP segment containing the HTTP POST command? Note that in order to find the POST command, you’ll need to dig into the packet content field at the bottom of the Wireshark window, looking for a segment with a “POST” within its DATA field._
 
-![image](https://github.com/adithya-9801/Assignment_4/assets/103358857/c78d503f-e098-4e88-9c21-af1d753a98b3)
+![image](https://github.com/adithya-9801/Assignment_4/assets/103358857/e5c24766-6e77-42d2-8930-5530107d6d5e)
 
 
-f. Plot the RTT graph using Wireshark.
+
+_f. Plot the RTT graph using Wireshark._
 
 ![image](https://github.com/adithya-9801/Assignment_4/assets/103358857/cd46fb19-6437-4eb1-9fc1-511642af7e4b)
 
-g. What is the length of each of the first six TCP segments (HTTP POST)?
+_g. What is the length of each of the first six TCP segments (HTTP POST)?_
 
 ![image](https://github.com/adithya-9801/Assignment_4/assets/103358857/dd1443e7-57f0-439f-af49-e11b4b0420f4)
 
 ![image](https://github.com/adithya-9801/Assignment_4/assets/103358857/f12dd708-1d26-4de0-8e24-ed0c2cc45cae)
 
 
-h. Are there any retransmitted segments in the trace file? What did you check for (in the trace) in order to answer this question?
+_h. Are there any retransmitted segments in the trace file? What did you check for (in the trace) in order to answer this question?_
+
+![image](https://github.com/adithya-9801/Assignment_4/assets/103358857/e85d6e05-e495-4c84-bb82-e6b1b45ed6e3)
+
+![image](https://github.com/adithya-9801/Assignment_4/assets/103358857/b899737f-20f2-4b08-8c70-7e9ec0b1f31c)
+
+
+_There's no retransmitted segments in the trace files since the time sequence graph, the sequence numbers are increasing._
+
+`If the initial round trip time (i-RTT) is same for the first 5 packets then it can also be considered as no retransmission.`
+
+
+
+
+_i. What is the throughput (bytes transferred per unit time) for the TCP connection? Explain how you calculated this value._
+
+
+![image](https://github.com/adithya-9801/Assignment_4/assets/103358857/5c9a58fc-10cc-4e40-a8a5-16bebddcfea9)
+
+
+## 2. Open the pcap file “udp” in Wireshark to answer the following questions:
+
+_j. Select one UDP packet from your trace. From this packet, determine how many fields the are in the UDP header. Name these fields._
+
+
+
+
+
+
+
 
 
 
