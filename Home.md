@@ -64,6 +64,24 @@ _i. What is the throughput (bytes transferred per unit time) for the TCP connect
 _j. Select one UDP packet from your trace. From this packet, determine how many fields the are in the UDP header. Name these fields._
 
 
+![image](https://github.com/adithya-9801/Assignment_4/assets/103358857/ef0711ce-4a59-4805-90e6-d819c59563f0)
+
+
+_k. By consulting the displayed information in Wireshark’s packet content field for this packet, determine the length (in bytes) of each of the UDP header fields._
+
+
+![image](https://github.com/adithya-9801/Assignment_4/assets/103358857/b8e3eae3-f61d-4fc6-b8d4-512c4c8a5025)
+
+
+_l. The value in the Length field is the length of what? Verify your claim with your captured UDP packet._
+
+
+![image](https://github.com/adithya-9801/Assignment_4/assets/103358857/f53dea5d-4c53-460d-bbe1-67d2a78ec71c)
+
+
+
+
+
 
 
 
