@@ -43,7 +43,8 @@ _h. Are there any retransmitted segments in the trace file? What did you check f
 
 ![image](https://github.com/adithya-9801/Assignment_4/assets/103358857/e85d6e05-e495-4c84-bb82-e6b1b45ed6e3)
 
-![image](https://github.com/adithya-9801/Assignment_4/assets/103358857/b899737f-20f2-4b08-8c70-7e9ec0b1f31c)
+![image](https://github.com/adithya-9801/Assignment_4/assets/103358857/e45c00c3-39e6-42ae-8c01-32b5ba309f01)
+
 
 
 _There's no retransmitted segments in the trace files since the time sequence graph, the sequence numbers are increasing._
